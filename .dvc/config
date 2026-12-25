@@ -1,4 +1,6 @@
 [core]
-    remote = local_remote
+    remote = localstorage
 ['remote "local_remote"']
     url = C:/Users/moham/dvc-remote/house-price-mlops
+['remote "localstorage"']
+    url = C:/Users/Younes/dvc-storage
